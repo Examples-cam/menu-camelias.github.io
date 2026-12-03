@@ -208,6 +208,13 @@ const menuItems = [
     imagen: "https://res.cloudinary.com/dvx8yz3sc/image/upload/w_700,q_auto,f_auto/v1767901518/lomores_aleyh0.jpg",
   },
   {
+    nombre: "Solomo salteado",
+    descripcion: "Carne de res 360gr, vegetales salteados en salsa teriyaki, arroz, papas a la francesa, croqueta de yuca.",
+    precio: 62000,
+    categoria: "platos a la carta",
+    imagen: "https://res.cloudinary.com/dlcsihevy/image/upload/v1796329197/IMG-20261026-WA0000_m5aidl.jpg",
+  },
+  {
     nombre: "Churrasco",
     descripcion: "Corte de res a la parrilla, jugoso y bien asado, acompañado de papas al vapor, arepa y ensalada fresca.",
     precio: 62000,
