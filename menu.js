@@ -210,7 +210,7 @@ const menuItems = [
   {
     nombre: "Solomo salteado",
     descripcion: "Carne de res 360gr, vegetales salteados en salsa teriyaki, arroz, papas a la francesa, croqueta de yuca.",
-    precio: 60w000,
+    precio: 60000,
     categoria: "platos a la carta",
     imagen: "https://res.cloudinary.com/dlcsihevy/image/upload/v1796329197/IMG-20261026-WA0000_m5aidl.jpg",
   },
